@@ -1,0 +1,490 @@
+  :root {
+    --navy-deep: #0A1526;
+    --navy: #0E1B33;
+    --navy-mid: #142644;
+    --navy-line: rgba(255,255,255,0.14);
+    --white: #FFFFFF;
+    --white-dim: #B7C1D6;
+    --white-faint: #7E8BA6;
+    --red: #C4283A;
+    --red-hover: #A81F30;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: auto; }
+
+  body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .display {
+    font-family: 'Fraunces', serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+  }
+
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  .narrow {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  a { color: inherit; }
+
+  /* ---------- Eyebrow ---------- */
+  .eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--white-faint);
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    padding: 40px 0 0;
+  }
+  header .wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1080px;
+  }
+  .mark {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--white-dim);
+    border-bottom: 1px solid var(--navy-line);
+    padding-bottom: 18px;
+    width: 100%;
+    max-width: 1080px;
+    text-align: center;
+    position: relative;
+  }
+  #diagnostic-header .mark {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+  #diagnostic-header .mark .brand-name { cursor: default; }
+  .progress {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white-faint);
+  }
+  .exit-link {
+    background: none;
+    border: none;
+    color: var(--white-faint);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .exit-link:hover { color: var(--white-dim); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 128px 0 96px;
+    text-align: center;
+  }
+  .hero .eyebrow { margin-bottom: 28px; }
+  .hero h1 {
+    font-size: clamp(34px, 5.2vw, 58px);
+    font-weight: 500;
+    line-height: 1.18;
+    max-width: 900px;
+    margin: 0 auto 30px;
+  }
+  .hero .sub {
+    max-width: 560px;
+    margin: 0 auto;
+    color: var(--white-dim);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  .hero .cta-row {
+    margin-top: 44px;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-block;
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    padding: 17px 38px;
+    border: 1px solid var(--red);
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:hover { background: var(--red-hover); border-color: var(--red-hover); }
+
+  .cta-note {
+    display: block;
+    margin-top: 16px;
+    font-size: 13px;
+    color: var(--white-faint);
+  }
+
+  /* ---------- Section rhythm ---------- */
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--navy-line);
+  }
+
+  .section-head {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+  .section-head .eyebrow { margin-bottom: 20px; }
+  .section-head h2 {
+    font-size: clamp(26px, 3.4vw, 36px);
+    font-weight: 500;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.3;
+  }
+
+  /* ---------- Recognition list ---------- */
+  .recognition-list {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .recognition-item {
+    display: flex;
+    gap: 24px;
+    padding: 26px 0;
+    border-top: 1px solid var(--navy-line);
+    text-align: left;
+  }
+  .recognition-item:last-child { border-bottom: 1px solid var(--navy-line); }
+  .recognition-item .glyph {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    color: var(--red);
+    flex-shrink: 0;
+    width: 20px;
+    padding-top: 2px;
+  }
+  .recognition-item p {
+    color: var(--white-dim);
+    font-size: 16.5px;
+    line-height: 1.7;
+  }
+
+  /* ---------- Diagnostic index (signature element) ---------- */
+  .index-section {
+    background: var(--navy-deep);
+  }
+  .index-list {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  .index-item {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 28px;
+    padding: 34px 0;
+    border-top: 1px solid var(--navy-line);
+    text-align: left;
+    align-items: start;
+  }
+  .index-item:last-child { border-bottom: 1px solid var(--navy-line); }
+  .index-num {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    color: var(--white-faint);
+    letter-spacing: 0.04em;
+    padding-top: 4px;
+  }
+  .index-item h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 21px;
+    margin-bottom: 8px;
+  }
+  .index-item p {
+    color: var(--white-dim);
+    font-size: 15.5px;
+    max-width: 520px;
+    line-height: 1.7;
+  }
+
+  /* ---------- How it works ---------- */
+  .steps {
+    max-width: 860px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+  .step {
+    text-align: left;
+    padding: 0 28px;
+    border-left: 1px solid var(--navy-line);
+  }
+  .step:first-child { border-left: none; padding-left: 0; }
+  .step .index-num {
+    display: block;
+    margin-bottom: 18px;
+  }
+  .step h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+  .step p {
+    color: var(--white-dim);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ---------- Pull quote / synthesis session ---------- */
+  .quote-section {
+    background: var(--navy-deep);
+  }
+  .quote-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+  blockquote {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(24px, 2.6vw, 30px);
+    line-height: 1.5;
+    color: var(--white);
+    text-align: left;
+  }
+  .quote-detail { text-align: left; }
+  .quote-detail .eyebrow { margin-bottom: 18px; }
+  .quote-detail p {
+    color: var(--white-dim);
+    font-size: 15.5px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+  }
+  .quote-detail p:last-of-type { margin-bottom: 0; }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta {
+    text-align: center;
+    padding: 112px 0 128px;
+  }
+  .final-cta h2 {
+    font-size: clamp(28px, 3.8vw, 40px);
+    font-weight: 500;
+    max-width: 620px;
+    margin: 0 auto 18px;
+    line-height: 1.3;
+  }
+  .final-cta .sub {
+    color: var(--white-dim);
+    max-width: 480px;
+    margin: 0 auto 40px;
+    font-size: 16px;
+  }
+
+  footer {
+    border-top: 1px solid var(--navy-line);
+    padding: 36px 0;
+    text-align: center;
+  }
+  footer p {
+    font-size: 13px;
+    color: var(--white-faint);
+    letter-spacing: 0.02em;
+  }
+
+  /* =========================================================
+     Inline diagnostic app
+     ========================================================= */
+  #diagnostic-view { display: none; }
+
+  #diagnostic-main {
+    padding: 88px 0 120px;
+  }
+  #diagnostic-main .wrap { max-width: 720px; }
+
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  .intro { text-align: center; }
+  .intro .eyebrow { margin-bottom: 24px; }
+  .intro h1 {
+    font-size: clamp(30px, 4.6vw, 44px);
+    font-weight: 500;
+    line-height: 1.22;
+    margin-bottom: 24px;
+  }
+  .intro p {
+    color: var(--white-dim);
+    font-size: 16.5px;
+    max-width: 520px;
+    margin: 0 auto 40px;
+    line-height: 1.75;
+  }
+
+  .q-eyebrow { margin-bottom: 20px; }
+  .q-text {
+    font-size: clamp(23px, 3.2vw, 30px);
+    font-weight: 500;
+    line-height: 1.35;
+    margin-bottom: 44px;
+    max-width: 600px;
+  }
+  .options { display: flex; flex-direction: column; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: var(--white);
+    border: none;
+    border-top: 1px solid var(--navy-line);
+    padding: 22px 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.12s ease, padding-left 0.12s ease;
+  }
+  .options .option:last-child { border-bottom: 1px solid var(--navy-line); }
+  .option::before {
+    content: "\2192";
+    position: absolute;
+    left: -20px;
+    top: 22px;
+    color: var(--red);
+    opacity: 0;
+    transition: opacity 0.12s ease, left 0.12s ease;
+  }
+  .option:hover, .option:focus-visible { padding-left: 16px; }
+  .option:hover::before, .option:focus-visible::before { left: -6px; opacity: 1; }
+
+  .skip-row { margin-top: 32px; text-align: center; }
+  .skip-link {
+    background: none;
+    border: none;
+    color: var(--white-faint);
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+  }
+  .skip-link:hover { color: var(--white-dim); }
+
+  .back-row { margin-top: 40px; }
+  .back-link {
+    background: none;
+    border: none;
+    color: var(--white-faint);
+    font-size: 13px;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+  }
+  .back-link:hover { color: var(--white-dim); }
+
+  .result-label { text-align: center; margin-bottom: 44px; }
+  .result-tag {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 18px;
+  }
+  .result-title {
+    font-size: clamp(30px, 4.4vw, 42px);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .secondary-note { margin-top: 18px; font-size: 14px; color: var(--white-faint); }
+
+  .result-body { max-width: 600px; margin: 0 auto; text-align: left; }
+  .result-body p { color: var(--white-dim); font-size: 17px; line-height: 1.8; margin-bottom: 24px; }
+  .next-move {
+    border-top: 1px solid var(--navy-line);
+    border-bottom: 1px solid var(--navy-line);
+    padding: 28px 0;
+    margin: 40px 0;
+  }
+  .next-move .eyebrow { margin-bottom: 12px; }
+  .next-move p { color: var(--white); font-size: 17px; margin-bottom: 0; }
+
+  .session-block {
+    background: var(--navy-deep);
+    border: 1px solid var(--navy-line);
+    padding: 48px 40px;
+    margin-top: 56px;
+  }
+  .session-block h2 { font-size: 22px; font-weight: 500; margin-bottom: 18px; }
+  .session-block > p { color: var(--white-dim); font-size: 15.5px; line-height: 1.75; margin-bottom: 22px; }
+  .session-quote {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--white);
+    margin-bottom: 26px;
+    border-left: 2px solid var(--red);
+    padding-left: 20px;
+  }
+  .deliverables { list-style: none; margin-bottom: 30px; }
+  .deliverables li { font-size: 14.5px; color: var(--white-dim); padding: 10px 0; border-top: 1px solid var(--navy-line); }
+  .deliverables li:last-child { border-bottom: 1px solid var(--navy-line); }
+  .session-cta { text-align: center; }
+  .session-note { text-align: center; margin-top: 46px; font-size: 14px; color: var(--white-faint); font-style: italic; }
+
+  .restart-row { text-align: center; margin-top: 40px; }
+  .restart-row button { font-size: 13px; color: var(--white-faint); text-decoration: underline; background: none; border: none; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .restart-row button:hover { color: var(--white-dim); }
+
+  @media (max-width: 760px) {
+    .quote-grid { grid-template-columns: 1fr; gap: 40px; }
+    .steps { grid-template-columns: 1fr; gap: 40px; }
+    .step { border-left: none; padding-left: 0; border-top: 1px solid var(--navy-line); padding-top: 32px; }
+    .step:first-child { border-top: none; padding-top: 0; }
+    .index-item { grid-template-columns: 48px 1fr; gap: 18px; }
+    section { padding: 72px 0; }
+    .hero { padding: 88px 0 64px; }
+  }
+
+  @media (max-width: 600px) {
+    #diagnostic-main { padding: 56px 0 80px; }
+    .session-block { padding: 36px 24px; }
+  }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }

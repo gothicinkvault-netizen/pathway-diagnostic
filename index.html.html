@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bottleneck Diagnostic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- =========================================================
+     MARKETING VIEW — canonical public page
+     ========================================================= -->
+<div id="marketing-view">
+
+  <header>
+    <div class="wrap">
+      <div class="mark">Apex Compass Solutions</div>
+    </div>
+  </header>
+
+  <section class="hero" style="border-top: none;">
+    <div class="wrap">
+      <div class="eyebrow">A Diagnostic for Coaches, Consultants &amp; Teams</div>
+      <h1 class="display">You came home with three notebooks of ideas — and no clear next step.</h1>
+      <p class="sub">Most people do not leave an event short on inspiration. They leave short on a decision. This short diagnostic identifies what is actually holding your plan in place and gives you a practical next move.</p>
+      <div class="cta-row">
+        <button class="btn" onclick="openDiagnostic()">Take the 10-Minute Diagnostic</button>
+        <span class="cta-note">Ten minutes. A plain result. No forced pitch.</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Recognition, Not Diagnosis</div>
+        <h2 class="display">If any of this sounds familiar, it probably is not a motivation problem.</h2>
+      </div>
+      <div class="recognition-list">
+        <div class="recognition-item">
+          <div class="glyph">—</div>
+          <p>The plan you sketched on day two is still open in a browser tab weeks later.</p>
+        </div>
+        <div class="recognition-item">
+          <div class="glyph">—</div>
+          <p>You came home with more tools than you use and more possible uses than you have hours.</p>
+        </div>
+        <div class="recognition-item">
+          <div class="glyph">—</div>
+          <p>You can explain the idea in conversation, but the first concrete step keeps stalling.</p>
+        </div>
+        <div class="recognition-item">
+          <div class="glyph">—</div>
+          <p>Your team came back energized, and now there are four versions of the plan with no clear driver.</p>
+        </div>
+        <div class="recognition-item">
+          <div class="glyph">—</div>
+          <p>You keep adding tools because choosing what to stop feels harder than starting something new.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="index-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What's Actually Going On</div>
+        <h2 class="display">There isn't one blocker. There are four.</h2>
+      </div>
+      <div class="index-list">
+        <div class="index-item">
+          <div class="index-num">01</div>
+          <div>
+            <h3 class="display">The Scope Blocker</h3>
+            <p>Too many ideas are still alive. Nothing has been ruled out, so nothing has been chosen.<br><strong style="color:var(--white);">Next move:</strong> choose one outcome and deliberately park the rest.</p>
+          </div>
+        </div>
+        <div class="index-item">
+          <div class="index-num">02</div>
+          <div>
+            <h3 class="display">The Sequence Blocker</h3>
+            <p>The right ideas are present, but the dependencies are out of order. The first step is unclear because it depends on three others.<br><strong style="color:var(--white);">Next move:</strong> map the smallest viable sequence from outcome to first action.</p>
+          </div>
+        </div>
+        <div class="index-item">
+          <div class="index-num">03</div>
+          <div>
+            <h3 class="display">The Ownership Blocker</h3>
+            <p>The plan may be sound, but no single person owns the next decision, deadline, or definition of done.<br><strong style="color:var(--white);">Next move:</strong> name one owner and one observable commitment.</p>
+          </div>
+        </div>
+        <div class="index-item">
+          <div class="index-num">04</div>
+          <div>
+            <h3 class="display">The System Blocker</h3>
+            <p>The plan has no reliable home. It is scattered across notebooks, tabs, AI chats, CRMs, and task lists, so it quietly disappears after the event energy fades.<br><strong style="color:var(--white);">Next move:</strong> choose one source of truth and connect only the tools required for the next action.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How the Diagnostic Works</div>
+        <h2 class="display">Fifteen minutes to a plain answer.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="index-num">01</span>
+          <h3 class="display">Answer ten questions</h3>
+          <p>About the event, the ideas you brought home, and what's happened — or hasn't — since. Written plainly, no jargon.</p>
+        </div>
+        <div class="step">
+          <span class="index-num">02</span>
+          <h3 class="display">Get your blocker</h3>
+          <p>A short, specific read on which of the four is actually holding your plan in place, and why.</p>
+        </div>
+        <div class="step">
+          <span class="index-num">03</span>
+          <h3 class="display">Receive your result</h3>
+          <p>Your bottleneck, in plain language, before any invitation. What you do with it — on your own or in a session — is up to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="wrap">
+      <div class="quote-grid">
+        <blockquote>
+          "I help coaches, consultants &amp; teams turn a pile of AI tools, CRM ideas, and unfinished projects into one clear, workable next step."
+        </blockquote>
+        <div class="quote-detail">
+          <div class="eyebrow">The Synthesis Session</div>
+          <p>A single working session, built around your diagnostic result. We bring the notebooks, the half-built systems, and the ideas that haven't found a home, and leave with one plan you can actually execute — not a longer list.</p>
+          <p>Booked directly from your diagnostic result, so the conversation starts where you actually are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta" style="border-top: 1px solid var(--navy-line);">
+    <div class="wrap">
+      <div class="eyebrow" style="margin-bottom: 24px;">Find the Bottleneck. Choose the Next Move.</div>
+      <h2 class="display">A clear next step is more valuable than another tool.</h2>
+      <p class="sub">Let's fix that before you dive into any other tools, prompts, or programs.</p>
+      <button class="btn" onclick="openDiagnostic()">Take the 10-Minute Diagnostic</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>Apex Compass Solutions</p>
+    </div>
+  </footer>
+
+</div>
+
+<!-- =========================================================
+     DIAGNOSTIC VIEW — inline interactive experience
+     ========================================================= -->
+<div id="diagnostic-view">
+
+  <header id="diagnostic-header">
+    <div class="wrap">
+      <div class="mark">
+        <span class="brand-name">Apex Compass Solutions</span>
+        <span class="progress" id="progress"></span>
+        <button class="exit-link" onclick="closeDiagnostic()">Back to overview</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="diagnostic-main">
+    <div class="wrap">
+
+      <section class="screen active" id="screen-intro">
+        <div class="intro">
+          <div class="eyebrow">The Bottleneck Diagnostic</div>
+          <h1 class="display">Find out what's actually holding your plan in place.</h1>
+          <p>Ten short questions about the ideas, tools, and unfinished projects you came home with. No motivation talk, no software recommendations — just a plain read on where things are stuck.</p>
+          <button class="btn" onclick="goTo(0)">Begin</button>
+          <span class="cta-note">Takes about five to ten minutes.</span>
+        </div>
+      </section>
+
+      <div id="questions-container"></div>
+
+      <section class="screen" id="screen-result">
+        <div class="result-label">
+          <div class="result-tag">Your Result</div>
+          <h1 class="result-title display" id="result-title"></h1>
+          <div class="secondary-note" id="result-secondary" style="display:none;"></div>
+        </div>
+        <div class="result-body">
+          <p id="result-description"></p>
+          <div class="next-move">
+            <div class="eyebrow">Do This Next</div>
+            <p id="result-next-move"></p>
+          </div>
+        </div>
+
+        <div class="session-block">
+          <h2 class="display">Want help turning the result into a working plan?</h2>
+          <p>The Synthesis Session is a focused working session — not another strategy download. We bring the ideas, half-built systems, and tool decisions together, then leave with one clear plan you can execute.</p>
+          <div class="session-quote">"I help coaches and consultants turn a pile of AI tools, CRM ideas, and unfinished projects into one clear, workable next step."</div>
+          <ul class="deliverables">
+            <li>One selected priority</li>
+            <li>A short "not now" list</li>
+            <li>One sequence or workflow map</li>
+            <li>Named owner and next decision</li>
+            <li>Minimum viable tool/system recommendation</li>
+            <li>A first action that can be completed within 48 hours</li>
+          </ul>
+          <div class="session-cta">
+            <a class="btn" id="calendar-link" href="https://apexcompasssolutions.ace.page/meet/one-on-one-meeting-explore-challenge" target="_blank" rel="noopener">Book a Synthesis Session</a>
+          </div>
+        </div>
+        <p class="session-note">The diagnostic gives you the bottleneck. The session helps you work through it.</p>
+
+        <div class="restart-row">
+          <button onclick="restart()">Start over</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+</div>
+
+<script src="diagnostic.js" defer></script>
+</body>
+</html>
